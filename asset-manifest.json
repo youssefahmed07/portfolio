@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.545ff137.css",
+    "main.js": "/portfolio/static/js/main.cfa14dfe.js",
+    "static/js/453.b2104ed5.chunk.js": "/portfolio/static/js/453.b2104ed5.chunk.js",
+    "static/media/youssef.jpg": "/portfolio/static/media/youssef.34ed5d84a9dc67c217c8.jpg",
+    "static/media/logo.svg": "/portfolio/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/portfolio/index.html",
+    "main.545ff137.css.map": "/portfolio/static/css/main.545ff137.css.map",
+    "main.cfa14dfe.js.map": "/portfolio/static/js/main.cfa14dfe.js.map",
+    "453.b2104ed5.chunk.js.map": "/portfolio/static/js/453.b2104ed5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.545ff137.css",
+    "static/js/main.cfa14dfe.js"
+  ]
+}
